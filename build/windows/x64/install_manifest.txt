@@ -1,0 +1,12 @@
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/icudtl.dat
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/flutter_windows.dll
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/file_selector_windows_plugin.dll
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.json
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+E:/Projectakhir_PAB1-main/inventaris/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
